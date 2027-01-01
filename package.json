@@ -47,12 +47,12 @@
   },
   "devDependencies": {
     "@debbl/eslint-config": "^3.4.0",
-    "bumpp": "^9.4.2",
-    "eslint": "8.57.0",
-    "rollup": "^4.20.0",
+    "bumpp": "^12.0.0",
+    "eslint": "10.17.0",
+    "rollup": "^5.0.0",
     "rollup-plugin-dts": "^6.1.1",
     "rollup-plugin-esbuild": "^6.1.1",
-    "typescript": "^5.5.4",
+    "typescript": "^7.0.0",
     "vitest": "^3.0.0"
   }
 }
